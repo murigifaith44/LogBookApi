@@ -1,0 +1,6 @@
+@LogBookApi_HostAddress = http://localhost:5255
+
+GET {{LogBookApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
